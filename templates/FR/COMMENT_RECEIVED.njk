@@ -1,3 +1,4 @@
-Commentaire recu: {{ title }}
-{% if message %}{{ message }}{% endif %}
+{% if payload.isReply %}Reponse{% else %}Commentaire{% endif %} recu: {{ title }}
+{% if actor %}par {{ actor }}{% endif %}
+{% if commentExcerpt %}{{ commentExcerpt }}{% endif %}
 {% if url %}{{ url }}{% endif %}

@@ -1,3 +1,4 @@
-Comment received: {{ title }}
-{% if message %}{{ message }}{% endif %}
+{% if payload.isReply %}Reply{% else %}Comment{% endif %} received: {{ title }}
+{% if actor %}by {{ actor }}{% endif %}
+{% if commentExcerpt %}{{ commentExcerpt }}{% endif %}
 {% if url %}{{ url }}{% endif %}
